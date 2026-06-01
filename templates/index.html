@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Job Skill Matcher</title>
+</head>
+<body>
+
+<h1>AI Job Skill Matcher</h1>
+
+<table border="1">
+
+<tr>
+<th>Job Title</th>
+<th>Match %</th>
+</tr>
+
+{% for job in jobs %}
+
+<tr>
+<td>{{ job["Job Title"] }}</td>
+<td>{{ job["Match %"] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+</html>
